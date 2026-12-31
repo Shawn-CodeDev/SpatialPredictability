@@ -1,0 +1,962 @@
+[
+  {
+    "id": "dj000",
+    "prompt": "a photo of an airplane left of an orange",
+    "position": {
+      "target": "airplane",
+      "reference": "orange",
+      "direction": "left of"
+    },
+    "seeds": [
+      420235661915235712,
+      601408392003466791,
+      1063076194316280178,
+      515439279368803319
+    ]
+  },
+  {
+    "id": "dj001",
+    "prompt": "a photo of a cat left of a computer keyboard",
+    "position": {
+      "target": "cat",
+      "reference": "computer keyboard",
+      "direction": "left of"
+    },
+    "seeds": [
+      783453234786541151,
+      916450335658897419,
+      510028082547325213,
+      675217900826663733
+    ]
+  },
+  {
+    "id": "dj002",
+    "prompt": "a photo of a zebra left of a bicycle",
+    "position": {
+      "target": "zebra",
+      "reference": "bicycle",
+      "direction": "left of"
+    },
+    "seeds": [
+      4965773122566219,
+      235356979402876130,
+      729272169244684304,
+      337247757809428181
+    ]
+  },
+  {
+    "id": "dj003",
+    "prompt": "a photo of an airplane left of a computer keyboard",
+    "position": {
+      "target": "airplane",
+      "reference": "computer keyboard",
+      "direction": "left of"
+    },
+    "seeds": [
+      355345016042105071,
+      943932734728313284,
+      257967071852805568,
+      87701357218798348
+    ]
+  },
+  {
+    "id": "dj004",
+    "prompt": "a photo of a toaster left of a cat",
+    "position": {
+      "target": "toaster",
+      "reference": "cat",
+      "direction": "left of"
+    },
+    "seeds": [
+      835970451411603391,
+      696074222807288905,
+      691036612981384444,
+      774846900722798434
+    ]
+  },
+  {
+    "id": "dj005",
+    "prompt": "a photo of a dog left of a backpack",
+    "position": {
+      "target": "dog",
+      "reference": "backpack",
+      "direction": "left of"
+    },
+    "seeds": [
+      812059729000319884,
+      1067336984587758308,
+      803036559763991745,
+      953214196396229135
+    ]
+  },
+  {
+    "id": "dj006",
+    "prompt": "a photo of a dining table left of a bird",
+    "position": {
+      "target": "dining table",
+      "reference": "bird",
+      "direction": "left of"
+    },
+    "seeds": [
+      1051461860219526572,
+      214531770399501356,
+      553145314535856775,
+      113180309600106453
+    ]
+  },
+  {
+    "id": "dj007",
+    "prompt": "a photo of a cat left of a suitcase",
+    "position": {
+      "target": "cat",
+      "reference": "suitcase",
+      "direction": "left of"
+    },
+    "seeds": [
+      959443639108078117,
+      616358284568600977,
+      121487466424858130,
+      631770567271131543
+    ]
+  },
+  {
+    "id": "dj008",
+    "prompt": "a photo of a tv remote left of a boat",
+    "position": {
+      "target": "tv remote",
+      "reference": "boat",
+      "direction": "left of"
+    },
+    "seeds": [
+      279671756335153646,
+      635534837311051839,
+      317493898131855983,
+      239719469081901405
+    ]
+  },
+  {
+    "id": "dj009",
+    "prompt": "a photo of a bed left of a microwave",
+    "position": {
+      "target": "bed",
+      "reference": "microwave",
+      "direction": "left of"
+    },
+    "seeds": [
+      760448880539432132,
+      665833414208948065,
+      141591368747495888,
+      177521463870101879
+    ]
+  },
+  {
+    "id": "dj010",
+    "prompt": "a photo of a truck left of a tv remote",
+    "position": {
+      "target": "truck",
+      "reference": "tv remote",
+      "direction": "left of"
+    },
+    "seeds": [
+      425440687106757412,
+      31260261926362875,
+      277736168352549071,
+      632454540104996480
+    ]
+  },
+  {
+    "id": "dj011",
+    "prompt": "a photo of a banana left of a sheep",
+    "position": {
+      "target": "banana",
+      "reference": "sheep",
+      "direction": "left of"
+    },
+    "seeds": [
+      717595686284843795,
+      775640663572332248,
+      142940891871260778,
+      154743562059768075
+    ]
+  },
+  {
+    "id": "dj012",
+    "prompt": "a photo of a motorcycle left of a hot dog",
+    "position": {
+      "target": "motorcycle",
+      "reference": "hot dog",
+      "direction": "left of"
+    },
+    "seeds": [
+      1081044804347916380,
+      1058179393046897411,
+      791888071138365107,
+      1070831112723257347
+    ]
+  },
+  {
+    "id": "dj013",
+    "prompt": "a photo of a computer mouse left of a motorcycle",
+    "position": {
+      "target": "computer mouse",
+      "reference": "motorcycle",
+      "direction": "left of"
+    },
+    "seeds": [
+      70686635342973992,
+      198708282060863859,
+      194110860624246241,
+      664562570044486644
+    ]
+  },
+  {
+    "id": "dj014",
+    "prompt": "a photo of a toaster left of an apple",
+    "position": {
+      "target": "toaster",
+      "reference": "apple",
+      "direction": "left of"
+    },
+    "seeds": [
+      926234809098637890,
+      605679229548957130,
+      526989265808835667,
+      1048257582291655214
+    ]
+  },
+  {
+    "id": "dj015",
+    "prompt": "a photo of a bench left of a chair",
+    "position": {
+      "target": "bench",
+      "reference": "chair",
+      "direction": "left of"
+    },
+    "seeds": [
+      992044174378768777,
+      882165681207570267,
+      514010265653953533,
+      1009378505250285286
+    ]
+  },
+  {
+    "id": "dj016",
+    "prompt": "a photo of a toaster right of a bicycle",
+    "position": {
+      "target": "toaster",
+      "reference": "bicycle",
+      "direction": "right of"
+    },
+    "seeds": [
+      1102588564934576647,
+      427081187388883490,
+      466536467085217248,
+      17486987058811337
+    ]
+  },
+  {
+    "id": "dj017",
+    "prompt": "a photo of a bicycle right of a toilet",
+    "position": {
+      "target": "bicycle",
+      "reference": "toilet",
+      "direction": "right of"
+    },
+    "seeds": [
+      223727055368443230,
+      1138984276654653096,
+      368900666499287452,
+      145336707120144323
+    ]
+  },
+  {
+    "id": "dj018",
+    "prompt": "a photo of a computer keyboard right of a bus",
+    "position": {
+      "target": "computer keyboard",
+      "reference": "bus",
+      "direction": "right of"
+    },
+    "seeds": [
+      966958000938966970,
+      375825252436760632,
+      375263928216925925,
+      81570125959298308
+    ]
+  },
+  {
+    "id": "dj019",
+    "prompt": "a photo of a laptop right of a backpack",
+    "position": {
+      "target": "laptop",
+      "reference": "backpack",
+      "direction": "right of"
+    },
+    "seeds": [
+      78961573563902926,
+      313948354506014918,
+      168575737283719074,
+      1002234727307081831
+    ]
+  },
+  {
+    "id": "dj020",
+    "prompt": "a photo of a sheep right of a truck",
+    "position": {
+      "target": "sheep",
+      "reference": "truck",
+      "direction": "right of"
+    },
+    "seeds": [
+      800212225912862737,
+      681065862329133678,
+      52762157041786217,
+      354280257455006138
+    ]
+  },
+  {
+    "id": "dj021",
+    "prompt": "a photo of a cow right of a bird",
+    "position": {
+      "target": "cow",
+      "reference": "bird",
+      "direction": "right of"
+    },
+    "seeds": [
+      55331965141999900,
+      820351588517284066,
+      72229288845232064,
+      359136573652553505
+    ]
+  },
+  {
+    "id": "dj022",
+    "prompt": "a photo of a donut right of a microwave",
+    "position": {
+      "target": "donut",
+      "reference": "microwave",
+      "direction": "right of"
+    },
+    "seeds": [
+      1063838778230038865,
+      62708021473775139,
+      408879833160164060,
+      560673672856721892
+    ]
+  },
+  {
+    "id": "dj023",
+    "prompt": "a photo of a bowl right of a motorcycle",
+    "position": {
+      "target": "bowl",
+      "reference": "motorcycle",
+      "direction": "right of"
+    },
+    "seeds": [
+      915610985542328334,
+      545146271729072850,
+      758787539233307903,
+      906285992992837758
+    ]
+  },
+  {
+    "id": "dj024",
+    "prompt": "a photo of a banana right of a teddy bear",
+    "position": {
+      "target": "banana",
+      "reference": "teddy bear",
+      "direction": "right of"
+    },
+    "seeds": [
+      217718960550243055,
+      746813643850760640,
+      310326662720539036,
+      623032241545178527
+    ]
+  },
+  {
+    "id": "dj025",
+    "prompt": "a photo of a bowl right of a tv",
+    "position": {
+      "target": "bowl",
+      "reference": "tv",
+      "direction": "right of"
+    },
+    "seeds": [
+      647403418741640840,
+      572130831028439917,
+      300461661044989696,
+      728911898786666987
+    ]
+  },
+  {
+    "id": "dj026",
+    "prompt": "a photo of a bowl right of a refrigerator",
+    "position": {
+      "target": "bowl",
+      "reference": "refrigerator",
+      "direction": "right of"
+    },
+    "seeds": [
+      617732912800832516,
+      387013505474353441,
+      190554934557599876,
+      948278317472739805
+    ]
+  },
+  {
+    "id": "dj027",
+    "prompt": "a photo of a laptop right of a dining table",
+    "position": {
+      "target": "laptop",
+      "reference": "dining table",
+      "direction": "right of"
+    },
+    "seeds": [
+      407959290321065103,
+      1122843680519366902,
+      295498171157649036,
+      180636371887817966
+    ]
+  },
+  {
+    "id": "dj028",
+    "prompt": "a photo of a train right of an oven",
+    "position": {
+      "target": "train",
+      "reference": "oven",
+      "direction": "right of"
+    },
+    "seeds": [
+      894372923351365291,
+      563116320097016107,
+      875338024667188017,
+      1061811274649258199
+    ]
+  },
+  {
+    "id": "dj029",
+    "prompt": "a photo of a sheep right of a dining table",
+    "position": {
+      "target": "sheep",
+      "reference": "dining table",
+      "direction": "right of"
+    },
+    "seeds": [
+      229383720188207619,
+      202068445974545264,
+      267402902360522507,
+      193631715661405701
+    ]
+  },
+  {
+    "id": "dj030",
+    "prompt": "a photo of an apple right of a microwave",
+    "position": {
+      "target": "apple",
+      "reference": "microwave",
+      "direction": "right of"
+    },
+    "seeds": [
+      880519958939694897,
+      249781511121264337,
+      419825836376220035,
+      488647751385995432
+    ]
+  },
+  {
+    "id": "dj031",
+    "prompt": "a photo of a hot dog right of a horse",
+    "position": {
+      "target": "hot dog",
+      "reference": "horse",
+      "direction": "right of"
+    },
+    "seeds": [
+      377853501334114911,
+      679199432349256694,
+      1121436549033724288,
+      330433486445337007
+    ]
+  },
+  {
+    "id": "dj032",
+    "prompt": "a photo of a tv above a suitcase",
+    "position": {
+      "target": "tv",
+      "reference": "suitcase",
+      "direction": "above"
+    },
+    "seeds": [
+      350661867848026371,
+      1006157872296351628,
+      705263541916524068,
+      783700260500113829
+    ]
+  },
+  {
+    "id": "dj033",
+    "prompt": "a photo of a computer keyboard above an oven",
+    "position": {
+      "target": "computer keyboard",
+      "reference": "oven",
+      "direction": "above"
+    },
+    "seeds": [
+      278818693577490996,
+      183369218714372071,
+      700400697424418832,
+      295395947307551149
+    ]
+  },
+  {
+    "id": "dj034",
+    "prompt": "a photo of a carrot above a truck",
+    "position": {
+      "target": "carrot",
+      "reference": "truck",
+      "direction": "above"
+    },
+    "seeds": [
+      797871904101452082,
+      934205785120296792,
+      1069185046133751886,
+      467431611270942134
+    ]
+  },
+  {
+    "id": "dj035",
+    "prompt": "a photo of a toaster above a donut",
+    "position": {
+      "target": "toaster",
+      "reference": "donut",
+      "direction": "above"
+    },
+    "seeds": [
+      1096331654892903897,
+      235349539945688040,
+      750954319238841380,
+      287031272482633145
+    ]
+  },
+  {
+    "id": "dj036",
+    "prompt": "a photo of a train above a computer mouse",
+    "position": {
+      "target": "train",
+      "reference": "computer mouse",
+      "direction": "above"
+    },
+    "seeds": [
+      187856348141171502,
+      1040804788242823449,
+      852672916068801210,
+      569414892797549735
+    ]
+  },
+  {
+    "id": "dj037",
+    "prompt": "a photo of a horse above a bicycle",
+    "position": {
+      "target": "horse",
+      "reference": "bicycle",
+      "direction": "above"
+    },
+    "seeds": [
+      394476017479376564,
+      1123454048286839726,
+      504979343712177257,
+      491072499253790042
+    ]
+  },
+  {
+    "id": "dj038",
+    "prompt": "a photo of a car above a bus",
+    "position": {
+      "target": "car",
+      "reference": "bus",
+      "direction": "above"
+    },
+    "seeds": [
+      188923394321787892,
+      46403548731808859,
+      809515001005798211,
+      1085508179273410343
+    ]
+  },
+  {
+    "id": "dj039",
+    "prompt": "a photo of a sheep above a chair",
+    "position": {
+      "target": "sheep",
+      "reference": "chair",
+      "direction": "above"
+    },
+    "seeds": [
+      427811778696799606,
+      748825299072055603,
+      787468112501451934,
+      9626121952928970
+    ]
+  },
+  {
+    "id": "dj040",
+    "prompt": "a photo of a bus above a sheep",
+    "position": {
+      "target": "bus",
+      "reference": "sheep",
+      "direction": "above"
+    },
+    "seeds": [
+      273668165582100217,
+      476681196599545785,
+      780635498446538630,
+      738275528153254922
+    ]
+  },
+  {
+    "id": "dj041",
+    "prompt": "a photo of a giraffe above a bicycle",
+    "position": {
+      "target": "giraffe",
+      "reference": "bicycle",
+      "direction": "above"
+    },
+    "seeds": [
+      1103583393375444735,
+      190945865479382219,
+      505048070884525068,
+      362552901249214882
+    ]
+  },
+  {
+    "id": "dj042",
+    "prompt": "a photo of a horse above a bed",
+    "position": {
+      "target": "horse",
+      "reference": "bed",
+      "direction": "above"
+    },
+    "seeds": [
+      224056117682206828,
+      487886738746459990,
+      51517524595555138,
+      982817109454897393
+    ]
+  },
+  {
+    "id": "dj043",
+    "prompt": "a photo of a computer mouse above a tv",
+    "position": {
+      "target": "computer mouse",
+      "reference": "tv",
+      "direction": "above"
+    },
+    "seeds": [
+      1131209166002445981,
+      705309040346016250,
+      795667829266148478,
+      1065241211084874115
+    ]
+  },
+  {
+    "id": "dj044",
+    "prompt": "a photo of a pizza above an airplane",
+    "position": {
+      "target": "pizza",
+      "reference": "airplane",
+      "direction": "above"
+    },
+    "seeds": [
+      846982042491726782,
+      38253830353806603,
+      837093494708895081,
+      482635174847689014
+    ]
+  },
+  {
+    "id": "dj045",
+    "prompt": "a photo of a sandwich above an elephant",
+    "position": {
+      "target": "sandwich",
+      "reference": "elephant",
+      "direction": "above"
+    },
+    "seeds": [
+      738605388351100166,
+      937139641459472075,
+      566856139703383471,
+      984165819751939017
+    ]
+  },
+  {
+    "id": "dj046",
+    "prompt": "a photo of a backpack above a microwave",
+    "position": {
+      "target": "backpack",
+      "reference": "microwave",
+      "direction": "above"
+    },
+    "seeds": [
+      581021457317610055,
+      979833642704236042,
+      122988726794185024,
+      300138690935576327
+    ]
+  },
+  {
+    "id": "dj047",
+    "prompt": "a photo of a pizza above a microwave",
+    "position": {
+      "target": "pizza",
+      "reference": "microwave",
+      "direction": "above"
+    },
+    "seeds": [
+      845308473364868744,
+      673264435417842625,
+      715855913616619038,
+      160436384395478167
+    ]
+  },
+  {
+    "id": "dj048",
+    "prompt": "a photo of a boat below a laptop",
+    "position": {
+      "target": "boat",
+      "reference": "laptop",
+      "direction": "below"
+    },
+    "seeds": [
+      1030763488454148113,
+      577366739781792273,
+      838061225696690068,
+      1022064212726415910
+    ]
+  },
+  {
+    "id": "dj049",
+    "prompt": "a photo of a bear below a suitcase",
+    "position": {
+      "target": "bear",
+      "reference": "suitcase",
+      "direction": "below"
+    },
+    "seeds": [
+      88967940742289762,
+      230142118805858381,
+      918864663800656221,
+      53046564407563444
+    ]
+  },
+  {
+    "id": "dj050",
+    "prompt": "a photo of a bear below a laptop",
+    "position": {
+      "target": "bear",
+      "reference": "laptop",
+      "direction": "below"
+    },
+    "seeds": [
+      895536288864255816,
+      1115599567896882366,
+      187817838951021265,
+      832379417609526748
+    ]
+  },
+  {
+    "id": "dj051",
+    "prompt": "a photo of a bus below a toilet",
+    "position": {
+      "target": "bus",
+      "reference": "toilet",
+      "direction": "below"
+    },
+    "seeds": [
+      1019214354136478591,
+      846656907644222806,
+      228801368418316723,
+      865063777695010645
+    ]
+  },
+  {
+    "id": "dj052",
+    "prompt": "a photo of a chair below a truck",
+    "position": {
+      "target": "chair",
+      "reference": "truck",
+      "direction": "below"
+    },
+    "seeds": [
+      503304865760068254,
+      616296854358982474,
+      792898176282247867,
+      140282209452697323
+    ]
+  },
+  {
+    "id": "dj053",
+    "prompt": "a photo of a banana below a giraffe",
+    "position": {
+      "target": "banana",
+      "reference": "giraffe",
+      "direction": "below"
+    },
+    "seeds": [
+      102747231264871296,
+      975049519933104291,
+      642407440778094060,
+      865310163396446343
+    ]
+  },
+  {
+    "id": "dj054",
+    "prompt": "a photo of an umbrella below a toaster",
+    "position": {
+      "target": "umbrella",
+      "reference": "toaster",
+      "direction": "below"
+    },
+    "seeds": [
+      1015508961381846586,
+      951485769214671575,
+      1133971561999794119,
+      686628720441141223
+    ]
+  },
+  {
+    "id": "dj055",
+    "prompt": "a photo of a hot dog below an apple",
+    "position": {
+      "target": "hot dog",
+      "reference": "apple",
+      "direction": "below"
+    },
+    "seeds": [
+      364864150211509259,
+      972116449565257267,
+      288767347094893977,
+      997447889139878739
+    ]
+  },
+  {
+    "id": "dj056",
+    "prompt": "a photo of a chair below an elephant",
+    "position": {
+      "target": "chair",
+      "reference": "elephant",
+      "direction": "below"
+    },
+    "seeds": [
+      217651946528389184,
+      700749198952407722,
+      250008594593032837,
+      1093854821424754320
+    ]
+  },
+  {
+    "id": "dj057",
+    "prompt": "a photo of a sports ball below an elephant",
+    "position": {
+      "target": "sports ball",
+      "reference": "elephant",
+      "direction": "below"
+    },
+    "seeds": [
+      1050474949951244588,
+      440354316465257462,
+      1024737384720035886,
+      318479342847178500
+    ]
+  },
+  {
+    "id": "dj058",
+    "prompt": "a photo of a carrot below a pizza",
+    "position": {
+      "target": "carrot",
+      "reference": "pizza",
+      "direction": "below"
+    },
+    "seeds": [
+      513428247222860999,
+      367599795692990321,
+      296326979428924774,
+      366567772474387043
+    ]
+  },
+  {
+    "id": "dj059",
+    "prompt": "a photo of a dog below a dining table",
+    "position": {
+      "target": "dog",
+      "reference": "dining table",
+      "direction": "below"
+    },
+    "seeds": [
+      491319639539649359,
+      431983735962359949,
+      631175192908073140,
+      771948924817240637
+    ]
+  },
+  {
+    "id": "dj060",
+    "prompt": "a photo of a sink below a car",
+    "position": {
+      "target": "sink",
+      "reference": "car",
+      "direction": "below"
+    },
+    "seeds": [
+      1041033368135242335,
+      1095593136486221585,
+      240927208614747838,
+      276457771019450850
+    ]
+  },
+  {
+    "id": "dj061",
+    "prompt": "a photo of a bear below a zebra",
+    "position": {
+      "target": "bear",
+      "reference": "zebra",
+      "direction": "below"
+    },
+    "seeds": [
+      329586148076502499,
+      438714796650422530,
+      1063278273902185130,
+      144303548606204737
+    ]
+  },
+  {
+    "id": "dj062",
+    "prompt": "a photo of a cow below a giraffe",
+    "position": {
+      "target": "cow",
+      "reference": "giraffe",
+      "direction": "below"
+    },
+    "seeds": [
+      996040988288760687,
+      545817182433747649,
+      76516007290143873,
+      477784796636422944
+    ]
+  },
+  {
+    "id": "dj063",
+    "prompt": "a photo of a sheep below a person",
+    "position": {
+      "target": "sheep",
+      "reference": "person",
+      "direction": "below"
+    },
+    "seeds": [
+      1133750995920452734,
+      379872846145398937,
+      889224626098468073,
+      960059205009709025
+    ]
+  }
+]
