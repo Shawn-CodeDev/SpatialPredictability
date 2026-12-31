@@ -15,7 +15,6 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2612.47597v1"><img alt="arXiv 2612.47597" src="https://img.shields.io/badge/arXiv-2612.47597-B33A40?logo=arxiv&amp;logoColor=white"></a>
   <a href="https://arxiv.org/pdf/2612.47597v1"><img alt="Read the paper as a PDF" src="https://img.shields.io/badge/Paper-PDF-38679A"></a>
-  <a href="#prompt-sets"><img alt="Explore the two prompt sets" src="https://img.shields.io/badge/Prompts-256_%2B_64-287661"></a>
   <a href="#citation"><img alt="BibTeX citation" src="https://img.shields.io/badge/BibTeX-705783?logo=latex&amp;logoColor=white"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-596472"></a>
 </p>
