@@ -1,5 +1,4 @@
-<h1 align="center">Spatial Predictability</h1>
-<p align="center"><strong>When Do Spatial Relations Become Predictable in Diffusion Models?</strong></p>
+<h1 align="center">When Do Spatial Relations Become Predictable in Diffusion Models?</h1>
 
 <p align="center">
   Song Yan<sup>1</sup> · Wei Zhai<sup>1,*</sup> · Zixun Fang<sup>1,2</sup> · Yawen Shao<sup>1,2</sup><br>
